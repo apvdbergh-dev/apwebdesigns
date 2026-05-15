@@ -2,13 +2,25 @@ import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
 
 function Navbar() {
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 backdrop-blur-xl bg-black/40 border-b border-white/10">
+    <nav className="fixed top-0 left-0 w-full z-50 backdrop-blur-xl bg-[#f5f3ee]/80 border-b border-black/5">
       <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
-        <h1 className="text-2xl font-black tracking-wide text-white">
-          AP Webdesigns
-        </h1>
+        <div className="flex items-center gap-4">
+          <div className="w-12 h-12 rounded-2xl bg-black text-white flex items-center justify-center font-black text-xl shadow-lg">
+            AP
+          </div>
 
-        <div className="flex gap-6 text-gray-300 text-lg">
+          <div>
+            <h1 className="text-2xl font-black tracking-tight text-black leading-none">
+              AP Webdesigns
+            </h1>
+
+            <p className="text-xs uppercase tracking-[3px] text-neutral-500 mt-1">
+              Premium Studio
+            </p>
+          </div>
+        </div>
+
+        <div className="flex gap-6 text-neutral-600 text-lg">
           <Link to="/" className="hover:text-cyan-400 transition">
             Home
           </Link>
@@ -253,38 +265,101 @@ function Home() {
 
 function Diensten() {
   return (
-    <div className="min-h-screen bg-[#050505] text-white px-6 py-40">
+    <div className="min-h-screen bg-[#f5f3ee] text-black px-6 py-40 overflow-hidden">
       <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-20">
-          <p className="uppercase tracking-[8px] text-cyan-400 mb-4 text-sm">
+        <div className="max-w-4xl mb-24">
+          <p className="uppercase tracking-[4px] text-neutral-500 mb-5 text-sm font-semibold">
             Diensten
           </p>
 
-          <h1 className="text-6xl font-black">Wat wij aanbieden</h1>
+          <h1 className="text-6xl md:text-8xl font-black leading-[0.95] tracking-tight mb-10">
+            Websites ontworpen om indruk te maken.
+          </h1>
+
+          <p className="text-neutral-600 text-xl leading-relaxed max-w-3xl">
+            Van moderne bedrijfswebsites tot premium webshops. Wij ontwerpen
+            digitale ervaringen die professioneel aanvoelen en vertrouwen
+            uitstralen.
+          </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
-          <div className="bg-white/5 border border-white/10 rounded-[30px] p-10 backdrop-blur-xl">
-            <div className="text-5xl mb-6">🎨</div>
-            <h2 className="text-3xl font-black mb-4">Webdesign</h2>
-            <p className="text-gray-400 text-lg leading-relaxed">
-              Moderne websites met premium uitstraling en snelle prestaties.
+        <div className="grid lg:grid-cols-2 gap-10 mb-10">
+          <div className="bg-black text-white rounded-[45px] p-12 min-h-[420px] flex flex-col justify-between shadow-2xl">
+            <div>
+              <p className="uppercase tracking-[3px] text-neutral-400 text-sm mb-5">
+                Webdesign
+              </p>
+
+              <h2 className="text-5xl font-black leading-tight mb-8">
+                Moderne websites met een premium uitstraling.
+              </h2>
+            </div>
+
+            <p className="text-neutral-300 text-lg leading-relaxed max-w-xl">
+              Strakke layouts, rustige kleuren en een professionele uitstraling
+              die perfect aansluit bij jouw merk.
             </p>
           </div>
 
-          <div className="bg-white/5 border border-white/10 rounded-[30px] p-10 backdrop-blur-xl">
-            <div className="text-5xl mb-6">🛒</div>
-            <h2 className="text-3xl font-black mb-4">Webshops</h2>
-            <p className="text-gray-400 text-lg leading-relaxed">
-              Luxe webshops met moderne layouts en snelle checkout.
+          <div className="bg-white rounded-[45px] p-12 border border-black/5 shadow-xl min-h-[420px] flex flex-col justify-between">
+            <div>
+              <p className="uppercase tracking-[3px] text-neutral-500 text-sm mb-5">
+                Webshops
+              </p>
+
+              <h2 className="text-5xl font-black leading-tight mb-8">
+                Online stores die luxe en betrouwbaar voelen.
+              </h2>
+            </div>
+
+            <p className="text-neutral-600 text-lg leading-relaxed max-w-xl">
+              Gebruiksvriendelijke webshops ontworpen voor snelheid, overzicht
+              en conversie.
+            </p>
+          </div>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-10 mt-10">
+          <div className="bg-[#ded7cb] rounded-[35px] p-10 shadow-xl">
+            <p className="uppercase tracking-[3px] text-neutral-600 text-sm mb-4">
+              Branding
+            </p>
+
+            <h3 className="text-4xl font-black mb-6 leading-tight">
+              Een sterke online uitstraling.
+            </h3>
+
+            <p className="text-neutral-700 text-lg leading-relaxed">
+              Consistente kleuren, typografie en uitstraling voor jouw merk.
             </p>
           </div>
 
-          <div className="bg-white/5 border border-white/10 rounded-[30px] p-10 backdrop-blur-xl">
-            <div className="text-5xl mb-6">🤖</div>
-            <h2 className="text-3xl font-black mb-4">AI Automatisering</h2>
-            <p className="text-gray-400 text-lg leading-relaxed">
-              Slimme AI integraties zoals chatbots en automatische systemen.
+          <div className="bg-white rounded-[35px] p-10 border border-black/5 shadow-xl">
+            <p className="uppercase tracking-[3px] text-neutral-500 text-sm mb-4">
+              Snelheid
+            </p>
+
+            <h3 className="text-4xl font-black mb-6 leading-tight">
+              Geoptimaliseerd voor elk apparaat.
+            </h3>
+
+            <p className="text-neutral-600 text-lg leading-relaxed">
+              Websites die soepel werken op mobiel, tablet en desktop.
+            </p>
+          </div>
+
+          <div className="bg-black text-white rounded-[35px] p-10 shadow-2xl">
+            <p className="uppercase tracking-[3px] text-neutral-400 text-sm mb-4">
+              Ondersteuning
+            </p>
+
+            <h3 className="text-4xl font-black mb-6 leading-tight">
+              Persoonlijke hulp en support.
+            </h3>
+
+            <p className="text-neutral-300 text-lg leading-relaxed">
+              Wij blijven betrokken zodat jouw website altijd goed blijft
+              werken.
             </p>
           </div>
         </div>
@@ -295,26 +370,99 @@ function Diensten() {
 
 function OverOns() {
   return (
-    <div className="min-h-screen bg-black text-white px-6 py-40">
-      <div className="max-w-5xl mx-auto text-center">
-        <p className="uppercase tracking-[8px] text-cyan-400 mb-4 text-sm">
-          Over Ons
-        </p>
+    <div className="min-h-screen bg-[#f5f3ee] text-black px-6 py-40 overflow-hidden">
+      <div className="max-w-7xl mx-auto">
+        <div className="grid lg:grid-cols-2 gap-20 items-center mb-32">
+          <div>
+            <p className="uppercase tracking-[4px] text-neutral-500 mb-5 text-sm font-semibold">
+              Over AP Webdesigns
+            </p>
 
-        <h1 className="text-6xl font-black mb-10">
-          Een agency gebouwd voor de moderne wereld
-        </h1>
+            <h1 className="text-6xl md:text-8xl font-black leading-[0.95] tracking-tight mb-10">
+              Een moderne studio met passie voor design.
+            </h1>
 
-        <p className="text-gray-300 text-xl leading-relaxed mb-8">
-          AP Webdesigns helpt bedrijven groeien met premium websites, moderne
-          branding en slimme technologie.
-        </p>
+            <p className="text-neutral-700 text-xl leading-relaxed mb-8 max-w-2xl">
+              AP Webdesigns helpt bedrijven om online professioneel, modern en
+              betrouwbaar over te komen.
+            </p>
 
-        <p className="text-gray-400 text-lg leading-relaxed">
-          Wij geloven dat een website meer moet zijn dan alleen een online
-          visitekaartje. Daarom bouwen wij websites die snel, professioneel en
-          gericht op conversie zijn.
-        </p>
+            <p className="text-neutral-600 text-lg leading-relaxed max-w-2xl">
+              Wij geloven dat een website tegenwoordig veel meer is dan alleen
+              een visitekaartje. Het is vaak de eerste indruk van een merk.
+              Daarom ontwerpen wij websites met een sterke uitstraling,
+              duidelijke structuur en een premium gevoel.
+            </p>
+          </div>
+
+          <div className="relative">
+            <div className="bg-black text-white rounded-[45px] p-12 shadow-2xl rotate-2">
+              <p className="uppercase tracking-[3px] text-neutral-400 text-sm mb-5">
+                Onze visie
+              </p>
+
+              <h2 className="text-5xl font-black leading-tight mb-8">
+                Design moet vertrouwen uitstralen.
+              </h2>
+
+              <p className="text-neutral-300 text-lg leading-relaxed">
+                Goede websites voelen rustig, professioneel en duidelijk aan.
+                Dat is precies waar wij ons op focussen.
+              </p>
+            </div>
+
+            <div className="absolute -bottom-10 -left-10 bg-white rounded-[30px] p-8 shadow-2xl border border-black/5 max-w-xs">
+              <h3 className="text-4xl font-black mb-2">120+</h3>
+              <p className="text-neutral-600 leading-relaxed">
+                Projecten ontworpen voor bedrijven en creators.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-10 mb-32">
+          <div className="bg-white rounded-[35px] p-10 shadow-xl border border-black/5">
+            <p className="uppercase tracking-[3px] text-neutral-500 text-sm mb-4">
+              Strategie
+            </p>
+
+            <h3 className="text-4xl font-black mb-6 leading-tight">
+              Gebouwd met een plan.
+            </h3>
+
+            <p className="text-neutral-600 text-lg leading-relaxed">
+              Elke website begint met een duidelijke strategie en structuur.
+            </p>
+          </div>
+
+          <div className="bg-black text-white rounded-[35px] p-10 shadow-2xl">
+            <p className="uppercase tracking-[3px] text-neutral-400 text-sm mb-4">
+              Design
+            </p>
+
+            <h3 className="text-4xl font-black mb-6 leading-tight">
+              Rustig & premium.
+            </h3>
+
+            <p className="text-neutral-300 text-lg leading-relaxed">
+              Minimalistische designs geïnspireerd door moderne agencies.
+            </p>
+          </div>
+
+          <div className="bg-[#ded7cb] rounded-[35px] p-10 shadow-xl">
+            <p className="uppercase tracking-[3px] text-neutral-600 text-sm mb-4">
+              Resultaat
+            </p>
+
+            <h3 className="text-4xl font-black mb-6 leading-tight">
+              Gemaakt om op te vallen.
+            </h3>
+
+            <p className="text-neutral-700 text-lg leading-relaxed">
+              Websites die professioneel ogen én klanten overtuigen.
+            </p>
+          </div>
+        </div>
       </div>
     </div>
   );
@@ -322,62 +470,95 @@ function OverOns() {
 
 function Contact() {
   return (
-    <div className="min-h-screen bg-[#050505] text-white px-6 py-40">
-      <div className="max-w-3xl mx-auto">
-        <div className="text-center mb-16">
-          <p className="uppercase tracking-[8px] text-cyan-400 mb-4 text-sm">
+    <div className="min-h-screen bg-[#f5f3ee] text-black px-6 py-40">
+      <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-20 items-start">
+        <div>
+          <p className="uppercase tracking-[4px] text-neutral-500 mb-5 text-sm font-semibold">
             Contact
           </p>
 
-          <h1 className="text-6xl font-black">Start jouw project 🚀</h1>
+          <h1 className="text-6xl md:text-8xl font-black leading-[0.95] tracking-tight mb-10">
+            Laten we samen iets moois bouwen.
+          </h1>
+
+          <p className="text-neutral-600 text-xl leading-relaxed max-w-xl">
+            Vertel iets over jouw idee, bedrijf of project en wij nemen zo snel
+            mogelijk contact op.
+          </p>
+
+          <div className="mt-16 space-y-8">
+            <div>
+              <p className="uppercase tracking-[3px] text-neutral-500 text-sm mb-2">
+                Email
+              </p>
+
+              <h3 className="text-3xl font-black">
+                apwebdesigns.nl@outlook.com
+              </h3>
+            </div>
+
+            <div>
+              <p className="uppercase tracking-[3px] text-neutral-500 text-sm mb-2">
+                Locatie
+              </p>
+
+              <h3 className="text-3xl font-black">Nederland</h3>
+            </div>
+          </div>
         </div>
 
         <form
           action="https://formspree.io/f/xlgwnpaj"
           method="POST"
-          className="bg-white/5 border border-white/10 backdrop-blur-xl rounded-[35px] p-10 space-y-8"
+          className="bg-white rounded-[45px] p-10 shadow-2xl border border-black/5 space-y-8"
         >
           <div>
-            <label className="block mb-3 text-lg text-gray-300">Naam</label>
+            <label className="block mb-3 text-sm uppercase tracking-[3px] text-neutral-500 font-semibold">
+              Naam
+            </label>
 
             <input
               type="text"
               name="name"
               required
-              className="w-full bg-black/40 border border-white/10 rounded-2xl px-6 py-5 text-white outline-none focus:border-cyan-400"
+              className="w-full bg-[#f5f3ee] border border-black/10 rounded-2xl px-6 py-5 outline-none focus:border-black transition"
               placeholder="Jouw naam"
             />
           </div>
 
           <div>
-            <label className="block mb-3 text-lg text-gray-300">Email</label>
+            <label className="block mb-3 text-sm uppercase tracking-[3px] text-neutral-500 font-semibold">
+              Email
+            </label>
 
             <input
               type="email"
               name="email"
               required
-              className="w-full bg-black/40 border border-white/10 rounded-2xl px-6 py-5 text-white outline-none focus:border-cyan-400"
+              className="w-full bg-[#f5f3ee] border border-black/10 rounded-2xl px-6 py-5 outline-none focus:border-black transition"
               placeholder="jij@email.com"
             />
           </div>
 
           <div>
-            <label className="block mb-3 text-lg text-gray-300">Bericht</label>
+            <label className="block mb-3 text-sm uppercase tracking-[3px] text-neutral-500 font-semibold">
+              Bericht
+            </label>
 
             <textarea
               name="message"
               required
               rows="6"
-              className="w-full bg-black/40 border border-white/10 rounded-2xl px-6 py-5 text-white outline-none focus:border-cyan-400"
+              className="w-full bg-[#f5f3ee] border border-black/10 rounded-2xl px-6 py-5 outline-none focus:border-black transition"
               placeholder="Vertel iets over jouw project"
             />
           </div>
 
           <button
             type="submit"
-            className="w-full bg-cyan-400 text-black py-5 rounded-2xl text-xl font-black hover:scale-[1.02] transition"
+            className="w-full bg-black text-white py-5 rounded-full text-lg font-semibold hover:scale-[1.02] transition"
           >
-            Verstuur Bericht
+            Verstuur bericht
           </button>
         </form>
       </div>
